@@ -12,3 +12,6 @@ wheels/
 #ENV
 .env
 .vscode
+
+# downloads folder
+downloads

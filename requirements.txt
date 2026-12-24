@@ -18,8 +18,7 @@ deep-translator
 langchain
 langchain-core
 langchain-community
-langchain-mistralai
-mistralai
+langchain-ollama
 
 # RAG Pipeline
 chromadb
