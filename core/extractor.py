@@ -4,10 +4,11 @@ from langchain_ollama import ChatOllama
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough, RunnableLambda
-
+import os
+AI_MODEL = os.getenv('MODEL_NAME')
 
 def get_llm():
-  return ChatOllama(model="gemma4:12b",temperature=0.2)
+  return ChatOllama(model=AI_MODEL,temperature=0.2)
 
 
 
