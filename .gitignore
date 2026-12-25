@@ -15,3 +15,6 @@ wheels/
 
 # downloads folder
 downloads
+
+#Vector DB
+vector_db
