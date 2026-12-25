@@ -10,7 +10,6 @@ EMBEDDING_MODEL = "qwen3-embedding:0.6b"
 def get_embeddings():
   return OllamaEmbeddings(
     model = EMBEDDING_MODEL,
-    model_kwargs = {"device" : "cpu"}
   )
 
 def build_vector_store(transcript:str)->Chroma:
