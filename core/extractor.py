@@ -8,7 +8,7 @@ import os
 AI_MODEL = os.getenv('MODEL_NAME')
 
 def get_llm():
-  return ChatOllama(model=AI_MODEL,temperature=0.2)
+  return ChatOllama(model=AI_MODEL,temperature=0.2,reasoning=False)
 
 
 

@@ -13,6 +13,7 @@ def get_llm():
     return ChatOllama(
         model=AI_MODEL,
         temperature=0.3,
+        reasoning=False
     )
 
 def format_docs(docs):
